@@ -1,0 +1,175 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Page background (futuristic gradient) ===== */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+
+  background: linear-gradient(135deg, #168edf, #2453f0, #0d22df);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* ===== Animated gradient ===== */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  margin-bottom: 1.8rem;
+  animation: fadeDown 0.8s ease-out;
+}
+
+.header h1 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #222;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.header img {
+  width: clamp(60px, 8vw, 90px);
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== Center wrapper ===== */
+.mid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== Form (Glass Card) ===== */
+form {
+  width: 100%;
+  max-width: 380px;
+  padding: clamp(1.6rem, 4vw, 2.2rem);
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+
+  animation: fadeUp 0.8s ease-out;
+}
+
+/* ===== Labels ===== */
+.form-label {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: #333;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* ===== Inputs ===== */
+.form-control {
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+  border: none;
+  outline: none;
+
+  background: rgba(255,255,255,0.6);
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  transform: scale(1.03);
+  box-shadow: 0 0 0 3px rgba(255, 122, 162, 0.35);
+}
+
+/* ===== Buttons ===== */
+button,
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(135deg, #3c1bce, #0217d6);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(255, 0, 128, 0.5);
+}
+
+button:active,
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive Info Box ===== */
+.Infos {
+  width: min(95%, 400px);
+  min-height: 100px;
+  margin: 1.5rem auto 0 auto;
+  padding: 1rem;
+
+  background: #fff;
+  border: 4px solid;
+  border-radius: 12px;
+  text-align: center;
+  border-color: #f51616;
+}
+
+.Infos h4 {
+  color: #f51616;
+}
+
+/* ===== Extra small devices ===== */
+@media (max-width: 480px) {
+  form {
+    max-width: 100%;
+  }
+}

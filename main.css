@@ -1,0 +1,157 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ===== Images (never overflow) ===== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  width: 100%;
+  padding: clamp(0.8rem, 2vw, 1.5rem) clamp(1rem, 4vw, 3rem);
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.navbar a {
+  text-decoration: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: clamp(0.85rem, 2vw, 1.1rem);
+}
+
+/* ===== Logo/Header Images ===== */
+.Logo img,
+.header img {
+  width: clamp(60px, 8vw, 110px);
+  border-radius: 50%;
+}
+
+/* ===== Home Section ===== */
+.home {
+  background: linear-gradient(135deg, #180ad1, #3112dd);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  margin: clamp(0.8rem, 3vw, 2rem);
+  border-radius: 30px;
+}
+
+.home h1 {
+  font-size: clamp(1.3rem, 4vw, 2.5rem);
+  text-align: center;
+  max-width: 500px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.home h2 {
+  text-align: center;
+  opacity: 0.8;
+}
+
+.home img {
+  width: clamp(200px, 40vw, 420px);
+  border-radius: 30px;
+}
+
+/* ===== Options Section ===== */
+.options {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+}
+
+.options img {
+  width: clamp(180px, 35vw, 350px);
+  border-radius: 20px;
+}
+
+.options button {
+  width: clamp(150px, 60vw, 300px);
+  padding: 0.9rem;
+  border-radius: 40px;
+  border: none;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  background: linear-gradient(135deg, #131eb9, #1c20f0);
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== About / Info ===== */
+.about h1,
+.about-history h2 {
+  text-align: center;
+  padding: 0.5rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Info h4 {
+  text-align: center;
+  color: #f51616;
+}
+
+.Info {
+  background: #fff;
+  border: 4px solid;
+  border-radius: 12px;
+  border-color: #f51616;
+  height: 100px;
+  width: 400px;
+  text-align: center;
+}
+
+/* ===== Breakpoints ===== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Small phones */
+@media (max-width: 500px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home {
+    padding: 1.5rem 1rem;
+  }
+}
+
+/* Very large screens (TV / wide monitors) */
+@media (min-width: 1600px) {
+  .home {
+    max-width: 1400px;
+    margin: 2rem auto;
+  }
+}
